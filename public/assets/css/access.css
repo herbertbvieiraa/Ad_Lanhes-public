@@ -1,0 +1,141 @@
+.access-page{min-height:100vh;display:flex;flex-direction:column}
+.access-header{min-height:82px;padding:12px max(calc((100vw - 1120px)/2),24px);display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--black);color:#fff}
+.access-home-link{color:var(--yellow);font-size:12px;font-weight:700;text-decoration:none}
+.access-home-link:focus-visible,.access-button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.access-main{width:min(100%,1120px);margin:0 auto;padding:clamp(32px,5vh,58px) 24px;flex:1;display:flex;flex-direction:column;justify-content:center}
+.access-intro{margin:0 0 23px;padding:0}
+.access-intro .section-label{margin-bottom:10px}
+.access-intro-row{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.access-intro h1{margin:0;color:var(--ink);font:900 clamp(46px,6.5vw,72px)/.9 var(--heading);letter-spacing:-.03em}
+.access-intro h1 span{color:var(--red)}
+.access-intro-row>p{margin:0 0 5px;color:var(--muted);font-size:14px}
+.access-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.access-card{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;min-width:0;min-height:390px;padding:clamp(26px,4vw,40px);border:0;animation:access-card-in .48s cubic-bezier(.2,.7,.25,1) both;transition:transform .2s ease,box-shadow .2s ease}
+.access-card>*{position:relative;z-index:1}
+.access-card:nth-child(2){animation-delay:.13s}
+.access-card:hover,.access-card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px #17171425}
+@keyframes access-card-in{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+.access-card-customer{background-color:var(--ink);background-image:linear-gradient(90deg,#090a08f2 0%,#090a08c9 55%,#090a0830 100%),url('../burger-photo.webp');background-size:cover;background-position:center 54%;color:#fff}
+.access-card-team{background:var(--yellow);color:var(--black)}
+.access-card-delivery{background:#c43a2f;color:#fff}
+.access-card-team:after{position:absolute;z-index:0;top:-105px;right:-75px;width:270px;height:270px;border:1px solid #17171442;border-radius:50%;box-shadow:0 0 0 20px #17171408,0 0 0 40px #17171406;content:"";pointer-events:none}
+.access-card-label{margin:0 0 16px;color:var(--yellow);font-size:10px;font-weight:700;letter-spacing:.13em}
+.access-card-team .access-card-label{color:#9e2f27}
+.access-card-delivery .access-card-label{color:#ffe36c}
+.access-card h2{max-width:440px;margin:0;color:#fff;font:900 clamp(36px,4.5vw,50px)/.95 var(--heading);letter-spacing:-.015em}
+.access-card-team h2{color:var(--black)}
+.access-card-delivery h2{color:#fff}
+.access-card>p:not(.access-card-label){max-width:370px;margin:15px 0 24px;color:#f5f1e6;font-size:14px;line-height:1.6}
+.access-card-team>p:not(.access-card-label){color:#302d25}
+.access-card-delivery>p:not(.access-card-label){color:#fff3ec}
+.access-button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:min(100%,390px);min-height:52px;margin-top:auto;padding:0 17px;background:var(--yellow);color:var(--black);font-size:12px;font-weight:700;text-decoration:none;transition:background .16s,transform .16s}
+.access-button:hover{transform:translateY(-1px);background:#ffe36c;color:var(--black)}
+.access-button-content{display:inline-flex;align-items:center;gap:10px;min-width:0}
+.access-button-icon{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:50%;background:#ffffff1a;color:var(--yellow);font-size:14px}
+.access-button-arrow{font-size:15px;font-style:normal;transition:transform .16s}
+.access-button:hover .access-button-arrow{transform:translateX(4px)}
+.access-button-team{background:var(--black);color:#fff}
+.access-button-team:hover{background:#34342f;color:#fff}
+.access-button-delivery{background:#171714;color:#fff}
+.access-button-delivery:hover{background:#34342f;color:#fff}
+.access-card .access-note{margin:14px 0 0;color:#e5e0d4;font-size:11px;line-height:1.5}
+.access-card-team .access-note{color:#514b3c}
+.access-card-delivery .access-note{color:#ffe4dd}
+.access-footer{padding:16px max(calc((100vw - 1120px)/2),24px);background:var(--black);color:#aaa99f;font-size:10px}
+@media(max-width:920px){.access-options{grid-template-columns:repeat(2,minmax(0,1fr))}.access-card-delivery{grid-column:1/-1}}
+@media(max-width:700px){.access-header{min-height:70px;padding:10px 16px}.access-header .brand-mark{width:40px;height:40px;font-size:31px}.access-header .brand-name{font-size:21px}.access-home-link{font-size:11px}.access-main{justify-content:flex-start;padding:34px 14px 40px}.access-intro{margin-bottom:18px}.access-intro-row{display:block}.access-intro h1{font-size:clamp(40px,10vw,54px)}.access-intro-row>p{margin-top:10px;font-size:13px}.access-options{grid-template-columns:1fr;gap:12px}.access-card-delivery{grid-column:auto}.access-card{min-height:330px;padding:24px 21px}.access-card-customer{background-position:center 54%}.access-card>p:not(.access-card-label){margin:12px 0 20px}.access-card .access-note{margin:12px 0 0}.access-footer{padding:14px 16px}}
+@media(max-width:360px){.access-header{padding-right:12px;padding-left:12px}.access-header .brand{gap:7px}.access-header .brand-name{font-size:18px}.access-home-link{font-size:10px}.access-card{min-height:310px;padding:21px 17px}}
+@media(prefers-reduced-motion:reduce){.access-card,.access-button,.access-button-arrow{animation:none;transition:none}.access-card:hover,.access-card:focus-within,.access-button:hover{transform:none}}
+
+.access-header{min-height:76px}
+.access-main{max-width:1160px}
+.access-intro{margin-bottom:28px}
+.access-intro h1{font-size:clamp(42px,5.5vw,66px);letter-spacing:-.025em}
+.access-intro-row>p{font-size:13px}
+.access-options{gap:16px}
+.access-card{min-height:310px;padding:clamp(24px,3vw,34px);border:1px solid #e4dfd3;border-top:3px solid var(--yellow);background:#fffdf8;color:var(--ink);box-shadow:0 6px 20px #17171409;animation:none}
+.access-card:nth-child(2){border-top-color:var(--red)}
+.access-card:nth-child(3){border-top-color:#171714}
+.access-card:hover,.access-card:focus-within{transform:translateY(-2px);box-shadow:0 10px 24px #17171412}
+.access-card-customer,.access-card-team,.access-card-delivery{background-color:#fffdf8;background-image:none;color:var(--ink)}
+.access-card-team:after{display:none}
+.access-card-label,.access-card-team .access-card-label,.access-card-delivery .access-card-label{margin-bottom:12px;color:#817a6d;font-size:10px;letter-spacing:.12em}
+.access-card h2,.access-card-team h2,.access-card-delivery h2{color:var(--ink);font-size:clamp(32px,3.8vw,42px)}
+.access-card>p:not(.access-card-label),.access-card-team>p:not(.access-card-label),.access-card-delivery>p:not(.access-card-label){color:#686357;font-size:13px;line-height:1.6}
+.access-card .access-note,.access-card-team .access-note,.access-card-delivery .access-note{color:#817a6d;font-size:11px}
+.access-button,.access-button-team,.access-button-delivery{min-height:48px;background:var(--ink);color:#fff;font-size:12px}
+.access-button:hover,.access-button-team:hover,.access-button-delivery:hover{background:#33322d;color:#fff}
+.access-button:focus-visible{outline-color:var(--red)}
+.access-footer{padding-top:18px;padding-bottom:18px}
+@media(max-width:700px){
+  .access-header{min-height:66px}
+  .access-intro h1{font-size:clamp(38px,9vw,50px)}
+  .access-card{min-height:260px;padding:22px 19px}
+  .access-card-customer{background-image:none}
+  .access-card>p:not(.access-card-label){margin:12px 0 18px}
+}
+@media(prefers-reduced-motion:reduce){.access-card:hover,.access-card:focus-within{transform:none}}
+.access-header .brand-mark{width:82px;height:54px}
+@media(max-width:700px){.access-header .brand-mark{width:68px;height:45px}}
+.access-card,.access-card-customer,.access-card-team,.access-card-delivery{border-top:4px solid #edc84c;background:#fffdf8;color:var(--ink)}
+.access-card:nth-child(2),.access-card:nth-child(3){border-top-color:#edc84c}
+.access-card-customer,.access-card-team,.access-card-delivery{background-image:none}
+.access-card-team:after{display:none}
+.access-card-label,.access-card-team .access-card-label,.access-card-delivery .access-card-label{color:#817a6d}
+.access-card h2,.access-card-team h2,.access-card-delivery h2{color:var(--ink)}
+.access-card>p:not(.access-card-label),.access-card-team>p:not(.access-card-label),.access-card-delivery>p:not(.access-card-label){color:#686357}
+.access-card .access-note,.access-card-team .access-note,.access-card-delivery .access-note{color:#817a6d}
+.access-button,.access-button-team,.access-button-delivery{min-height:50px;border-radius:2px;background:#c43a2f;color:#fff}
+.access-button:hover,.access-button-team:hover,.access-button-delivery:hover{background:#a82e25;color:#fff}
+.access-page{min-height:100svh}
+.access-home-link{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:360px){
+  .access-main{padding-right:12px;padding-left:12px}
+  .access-card{padding:20px 16px}
+  .access-button{padding-right:12px;padding-left:12px}
+}
+@media(max-width:700px) and (orientation:landscape){
+  .access-main{padding-top:22px}
+  .access-card{min-height:230px}
+}
+
+.access-header{min-height:58px;padding-top:6px;padding-bottom:6px}
+.access-header .brand-mark{width:68px;height:44px}
+.access-main{padding-top:18px;padding-bottom:18px}
+.access-intro{margin-bottom:12px}
+.access-intro h1{font-size:clamp(38px,4.8vw,58px)}
+.access-options{gap:12px}
+.access-card{min-height:230px;padding:18px}
+.access-card-label,.access-card-team .access-card-label,.access-card-delivery .access-card-label{margin-bottom:6px}
+.access-card h2,.access-card-team h2,.access-card-delivery h2{font-size:clamp(28px,3vw,34px)}
+.access-card>p:not(.access-card-label),.access-card-team>p:not(.access-card-label),.access-card-delivery>p:not(.access-card-label){margin:8px 0 10px;font-size:11px;line-height:1.45}
+.access-button,.access-button-team,.access-button-delivery{min-height:44px}
+.access-card .access-note,.access-card-team .access-note,.access-card-delivery .access-note{margin-top:6px;font-size:9.5px;line-height:1.35}
+.access-page .site-footer-main{gap:16px 24px;padding:18px 0 12px}
+.access-page .site-footer-brand .brand-mark,.access-page .site-footer-logo-frame{width:48px;height:38px}
+.access-page .site-footer-brand .brand-name{font-size:20px}
+.access-page .site-footer-description{margin-top:8px;font-size:10.5px;line-height:1.45}
+.access-page .site-footer-group,.access-page .site-footer-hours{gap:6px;padding-top:2px}
+.access-page .site-footer-group h2,.access-page .site-footer-hours h2{margin-bottom:2px}
+.access-page .site-footer-bottom{min-height:36px}
+@media(max-width:960px){
+  .access-page .site-footer-main{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 20px}
+  .access-page .site-footer-about{grid-column:1/-1}
+}
+@media(max-width:700px){
+  .access-header{min-height:56px}
+  .access-main{padding-top:18px;padding-bottom:20px}
+  .access-intro{margin-bottom:12px}
+  .access-options{gap:10px}
+  .access-card{min-height:215px;padding:16px}
+  .access-page .site-footer-main,.access-page .site-footer-bottom{width:calc(100% - 32px)}
+  .access-page .site-footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;padding:16px 0 12px}
+  .access-page .site-footer-about{grid-column:1/-1}
+  .access-page .site-footer-bottom{align-items:flex-start;flex-direction:column;gap:5px;padding:8px 0}
+}
+@media(max-width:360px){
+  .access-main{padding-top:14px;padding-bottom:18px}
+  .access-card{min-height:205px;padding:15px 13px}
+  .access-page .site-footer-main,.access-page .site-footer-bottom{width:calc(100% - 24px)}
+  .access-page .site-footer-main{column-gap:10px}
+}

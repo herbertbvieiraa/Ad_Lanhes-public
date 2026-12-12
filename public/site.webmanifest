@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "AD LANCHES - Sabor que conquista",
+  "short_name": "AD LANCHES",
+  "description": "Cardapio digital da AD LANCHES.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#090a08",
+  "theme_color": "#171714",
+  "icons": [
+    {
+      "src": "/assets/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

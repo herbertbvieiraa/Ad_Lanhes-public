@@ -1,0 +1,48 @@
+.customer-account-page{min-height:100vh;display:flex;flex-direction:column}.customer-account-page .top-strip a{color:var(--black);font-size:10px;font-weight:700;text-decoration:none}.customer-account-header{min-height:78px;background:var(--black);display:flex;align-items:center;justify-content:space-between;padding:0 max(calc((100vw - 970px)/2),24px)}.customer-menu-link,.customer-account-footer a{color:var(--yellow);font-size:11px;font-weight:700;text-decoration:none}.customer-account-main{flex:1;padding:52px 16px 64px}.customer-account-card{width:min(100%,590px);margin:0 auto;padding:32px;background:var(--white);border-top:4px solid var(--yellow);box-shadow:0 12px 40px #1717140d}.customer-account-heading{margin-bottom:22px}.customer-account-heading h1{font:900 42px/.95 var(--heading);margin:0 0 9px}.customer-account-heading h1 span{color:var(--red)}.customer-account-heading>p:last-child{font-size:12px;color:var(--muted);margin:0}.customer-account-switch{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);margin-bottom:20px}.customer-account-switch button{border:0;border-bottom:3px solid transparent;background:transparent;padding:12px;font:700 12px var(--body);color:var(--muted);cursor:pointer}.customer-account-switch button.active{border-color:var(--red);color:var(--ink)}.customer-account-form .button-red{width:100%;justify-content:space-between;margin-top:3px}.customer-account-form .field-label{font-size:11px;margin-bottom:12px}.customer-account-form .field-label input,.customer-profile-form .field-label input{min-height:43px;font-size:12px}.customer-field-hint{color:var(--muted);font-weight:400}.customer-consent{display:flex;align-items:flex-start;gap:9px;margin:5px 0 17px;font-size:10px;line-height:1.5;color:#5d5a51}.customer-consent input{margin-top:2px;accent-color:var(--red)}.customer-support-note,.customer-account-footnote{font-size:10px;line-height:1.55;color:var(--muted);margin:16px 0 0}.customer-support-note a{display:inline-block;margin-left:4px;color:var(--red);font-weight:700}.customer-account-message{display:none;margin:0 0 14px;padding:10px 12px;background:#fff1df;border-left:3px solid var(--red);font-size:11px;line-height:1.45}.customer-account-message.show{display:block}.customer-account-message.success{background:#edf5e9;border-color:var(--green);color:#365532}.customer-account-page [hidden]{display:none!important}.customer-dashboard-top,.customer-orders-heading{display:flex;align-items:center;justify-content:space-between;gap:14px}.customer-dashboard-top{padding:12px 0 19px;border-bottom:1px solid var(--line)}.customer-dashboard-top h2{font:800 25px var(--heading);margin:0}.customer-muted{font-size:10px;color:var(--muted);margin:4px 0}.customer-profile-form{padding:18px 0 21px;border-bottom:1px solid var(--line)}.customer-profile-form h3,.customer-orders-heading h3{font:800 22px var(--heading);margin:0 0 12px}.customer-profile-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.customer-profile-form .field-label{margin-bottom:8px}.customer-profile-form .button-quiet,.customer-orders-heading .button-quiet{min-height:36px;font-size:10px;padding:0 12px}.customer-order-history{padding-top:20px}.customer-orders-heading{margin-bottom:13px}.customer-orders-heading .section-label{margin-bottom:3px}.customer-orders-heading h3{margin:0}.customer-orders-list{display:grid;gap:10px}.customer-order-card{padding:13px 14px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--yellow)}.customer-order-card-head{display:flex;justify-content:space-between;gap:10px;align-items:center}.customer-order-code{font:800 19px var(--heading)}.customer-order-status{font-size:10px;font-weight:700;color:var(--red);text-align:right}.customer-order-meta,.customer-order-items{font-size:10px;line-height:1.55;color:#6b675e;margin-top:5px}.customer-order-total{font:800 17px var(--heading);color:var(--ink);margin-top:7px}.customer-order-empty{padding:20px;text-align:center;background:#fff;border:1px dashed var(--line);font-size:11px;color:var(--muted)}.customer-back-link{display:inline-block;margin-top:22px;color:var(--muted);font-size:10px;text-decoration:none}.customer-account-footer{display:flex;justify-content:space-between;padding:17px max(calc((100vw - 970px)/2),24px);background:var(--black);color:#aaa99f;font-size:9px}.customer-account-footer a{font-size:9px}
+@media(max-width:600px){.customer-account-header{min-height:68px;padding:0 16px}.customer-account-main{padding:28px 12px 40px}.customer-account-card{padding:23px 18px}.customer-account-heading h1{font-size:36px}.customer-profile-fields{grid-template-columns:1fr;gap:0}.customer-account-footer{padding:15px 16px}}
+.customer-account-header .brand-mark{width:82px;height:54px}
+@media(max-width:600px){.customer-account-header .brand-mark{width:68px;height:45px}}
+.customer-account-card{min-width:0}
+.customer-account-form .field-label input,.customer-profile-form .field-label input{width:100%;max-width:100%;min-width:0}
+.customer-account-form button:focus-visible,.customer-account-switch button:focus-visible,.customer-profile-form button:focus-visible,.customer-orders-heading button:focus-visible,.customer-dashboard-top button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.customer-order-card-head{flex-wrap:wrap}
+.customer-order-code,.customer-order-meta,.customer-order-items{overflow-wrap:anywhere}
+@media(max-width:600px){.customer-account-main{padding:24px 12px 38px}.customer-account-card{padding:clamp(20px,6vw,27px) clamp(16px,5vw,22px)}.customer-account-heading h1{font-size:clamp(34px,9vw,40px)}.customer-account-heading>p:last-child{font-size:13px;line-height:1.55}.customer-account-switch button{min-height:44px;font-size:13px}.customer-account-form .field-label,.customer-profile-form .field-label{font-size:12px}.customer-account-form .field-label input,.customer-profile-form .field-label input{min-height:48px;font-size:16px}.customer-account-form .button-red{min-height:48px;font-size:13px}.customer-consent{font-size:12px}.customer-support-note,.customer-account-footnote{font-size:12px}.customer-dashboard-top h2{font-size:23px}.customer-muted,.customer-order-meta,.customer-order-items,.customer-order-status{font-size:12px}.customer-order-empty{font-size:13px}.customer-account-footer{flex-wrap:wrap;gap:8px;font-size:10px}}
+@media(max-width:360px){.customer-account-header{padding-right:12px;padding-left:12px}.customer-account-header .brand{gap:7px}.customer-account-header .brand-name{font-size:19px}.customer-menu-link{font-size:10px}.customer-order-card{padding:11px}}
+
+.customer-account-header{min-height:74px}
+.customer-account-main{padding-top:clamp(32px,6vh,64px)}
+.customer-account-card{border:1px solid #e3ded2;border-top:4px solid var(--yellow);box-shadow:0 12px 36px #1717140e}
+.customer-account-heading h1{font-size:clamp(36px,5vw,44px);letter-spacing:-.02em}
+.customer-account-heading>p:last-child{font-size:13px;line-height:1.6}
+.customer-account-switch{border-color:#e4dfd3}
+.customer-account-switch button{min-height:46px;font-size:13px}
+.customer-account-form .field-label,.customer-profile-form .field-label{font-size:12px}
+.customer-account-form .field-label input,.customer-profile-form .field-label input{min-height:48px;border-radius:2px;font-size:14px}
+.customer-account-form .field-label input:focus,.customer-profile-form .field-label input:focus{border-color:var(--red);box-shadow:0 0 0 3px #c43a2f1c}
+.customer-account-form .button-red{min-height:48px;border-radius:2px;font-size:13px}
+.customer-account-switch button:focus-visible,.customer-profile-form button:focus-visible,.customer-orders-heading button:focus-visible,.customer-dashboard-top button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.customer-account-message{padding:12px 14px;font-size:12px}
+.customer-account-footnote,.customer-support-note{font-size:11px;line-height:1.65}
+@media(max-width:600px){
+  .customer-account-main{padding-top:25px;padding-bottom:38px}
+  .customer-account-card{padding:clamp(20px,6vw,27px) clamp(16px,5vw,22px)}
+  .customer-account-form .field-label,.customer-profile-form .field-label{font-size:12px}
+  .customer-account-form .field-label input,.customer-profile-form .field-label input{font-size:16px}
+  .customer-account-footnote,.customer-support-note{font-size:12px}
+}
+.customer-account-heading h2{margin:0;color:var(--ink);font:900 clamp(32px,4vw,43px)/1.05 var(--heading);letter-spacing:-.02em}
+.customer-account-heading h2 span{color:var(--red)}
+.customer-account-page{min-height:100svh}
+.customer-dashboard-top>div:first-child{min-width:0}
+#customer-account-email{overflow-wrap:anywhere}
+.customer-back-link{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:600px){
+  .customer-account-header{padding-right:max(12px,env(safe-area-inset-right));padding-left:max(12px,env(safe-area-inset-left))}
+  .customer-account-main{padding-right:max(12px,env(safe-area-inset-right));padding-left:max(12px,env(safe-area-inset-left))}
+  .customer-account-card{width:100%}
+}
+@media(max-width:360px){
+  .customer-account-switch button{padding-right:6px;padding-left:6px}
+  .customer-dashboard-top{flex-wrap:wrap}
+}

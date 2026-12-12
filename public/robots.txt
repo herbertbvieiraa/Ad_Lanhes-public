@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api.php
+Disallow: /*?admin
+Disallow: /panel/
+Disallow: /delivery/
+Disallow: /account/
+Disallow: /acesso/
+Sitemap: https://ad-lanhes.vercel.app/sitemap.xml

@@ -1,0 +1,11 @@
+/database/*.sqlite
+/database/*.sqlite-shm
+/database/*.sqlite-wal
+/.env
+/.env.*
+!/.env.example
+/whatsapp-evolution/.env
+/-H
+/public/assets/uploads/*
+!/public/assets/uploads/.htaccess
+/vendor/

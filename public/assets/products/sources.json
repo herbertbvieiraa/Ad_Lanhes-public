@@ -1,0 +1,156 @@
+[
+  {
+    "id": "hamburguer",
+    "name": "Hambúrguer",
+    "source": "Unsplash",
+    "title": "Burger with lettuce and fries - Free Photo on Unsplash",
+    "license": "https://unsplash.com/license",
+    "evidence": "Resultado indicou Download this free HD photo.",
+    "file": "/assets/products/hamburguer.webp",
+    "width": 1440,
+    "height": 960
+  },
+  {
+    "id": "comilao",
+    "name": "Comilão",
+    "source": "Pexels",
+    "title": "Gourmet Burger with Egg and Fries on Plate · Free Stock Photo",
+    "license": "https://www.pexels.com/license/",
+    "evidence": "Página mostrou Free em License e Free download.",
+    "file": "/assets/products/comilao.webp",
+    "width": 1440,
+    "height": 960
+  },
+  {
+    "id": "x-burguer",
+    "name": "X Burguer",
+    "source": "FreeRangeStock",
+    "title": "Cheeseburger With Lettuce and Tomato on Table",
+    "license": "https://freerangestock.com",
+    "evidence": "Resultado informou CC0; não foi necessária atribuição, segundo a busca.",
+    "file": "/assets/products/x-burguer.webp",
+    "width": 1440,
+    "height": 960
+  },
+  {
+    "id": "bacon-burguer",
+    "name": "Bacon Burguer",
+    "source": "Pexels",
+    "title": "Delicious Cheeseburger with Bacon and Sauce · Free Stock Photo",
+    "license": "https://www.pexels.com/license/",
+    "evidence": "Título indica Free Stock Photo; licença específica não foi confirmada.",
+    "file": "/assets/products/bacon-burguer.webp",
+    "width": 1440,
+    "height": 1137
+  },
+  {
+    "id": "egg-bacon",
+    "name": "Egg Bacon",
+    "source": "Pexels",
+    "title": "Gourmet Cheeseburger with Egg and Bacon · Free Stock Photo",
+    "license": "https://www.pexels.com/license/",
+    "evidence": "Resultado informou Free download e License: Free.",
+    "file": "/assets/products/egg-bacon.webp",
+    "width": 1440,
+    "height": 1137
+  },
+  {
+    "id": "x-egg",
+    "name": "X Egg",
+    "source": "Pexels",
+    "title": "Hamburger with Egg · Free Stock Photo",
+    "license": "https://www.pexels.com/license/",
+    "evidence": "Resultado informou Free download e License: Free.",
+    "file": "/assets/products/x-egg.webp",
+    "width": 1440,
+    "height": 960
+  },
+  {
+    "id": "x-bacon",
+    "name": "X Bacon",
+    "source": "Pexels",
+    "title": "A Close-up Shot of a Cheeseburger with Bacon · Free Stock Photo",
+    "license": "https://www.pexels.com/license/",
+    "evidence": "Página indicou Free download e License: Free.",
+    "file": "/assets/products/x-bacon.webp",
+    "width": 1440,
+    "height": 1137
+  },
+  {
+    "id": "x-egg-bacon",
+    "name": "X Egg Bacon",
+    "source": "Pexels",
+    "title": "Delicious Cheeseburger with Bacon and Egg · Free Stock Photo",
+    "license": "https://www.pexels.com/license/",
+    "evidence": "Indicação Free Stock Photo; licença específica não confirmada.",
+    "file": "/assets/products/x-egg-bacon.webp",
+    "width": 1440,
+    "height": 1137
+  },
+  {
+    "id": "x-frango",
+    "name": "X Frango",
+    "source": "Pexels",
+    "title": "A Chicken Burger in Close-Up Photography · Free Stock Photo",
+    "license": "https://www.pexels.com/license/",
+    "evidence": "Resultado informou Free download e License Free.",
+    "file": "/assets/products/x-frango.webp",
+    "width": 1440,
+    "height": 915
+  },
+  {
+    "id": "x-tudo",
+    "name": "X Tudo",
+    "source": "Unsplash",
+    "title": "A gourmet burger with bacon, cheese, and a fried egg",
+    "license": "https://unsplash.com/license",
+    "evidence": "Resultado indicou uso gratuito sob Unsplash License.",
+    "file": "/assets/products/x-tudo.webp",
+    "width": 960,
+    "height": 1440
+  },
+  {
+    "id": "x-tonelada",
+    "name": "X Tonelada",
+    "source": "Pexels",
+    "title": "Triple Burger Photos, Download The BEST Free Triple Burger Stock Photos & HD Images",
+    "license": "https://www.pexels.com/license/",
+    "evidence": "Resultado categorizado como Free Triple Burger Stock Photos.",
+    "file": "/assets/products/x-tonelada.webp",
+    "width": 1440,
+    "height": 961
+  },
+  {
+    "id": "macarrao-bacon",
+    "name": "Macarrão Bacon",
+    "source": "Unsplash",
+    "title": "A white plate topped with spaghetti and bacon",
+    "license": "https://unsplash.com/license",
+    "evidence": "Licença Unsplash diz que imagens podem ser baixadas e usadas gratuitamente.",
+    "file": "/assets/products/macarrao-bacon.webp",
+    "width": 1440,
+    "height": 960
+  },
+  {
+    "id": "macarrao-calabresa",
+    "name": "Macarrão Calabresa",
+    "source": "Easy and Delish",
+    "title": "BEST Sausage Pasta Recipe",
+    "license": "https://www.easyanddelish.com/",
+    "evidence": "Licença da imagem não foi confirmada; uso ilustrativo, verificar antes de uso comercial.",
+    "file": "/assets/products/macarrao-calabresa.webp",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "id": "macarrao-frango",
+    "name": "Macarrão Frango",
+    "source": "Unsplash",
+    "title": "spaghetti and fried chicken platter on table",
+    "license": "https://unsplash.com/license",
+    "evidence": "Resultado indicou uso gratuito sob Unsplash License.",
+    "file": "/assets/products/macarrao-frango.webp",
+    "width": 1440,
+    "height": 922
+  }
+]

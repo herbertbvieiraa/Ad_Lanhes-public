@@ -1,0 +1,13 @@
+.git
+.env
+.env.*
+!.env.example
+.mcp.json
+.vscode
+plan.md
+TODO.md
+database/*.sqlite
+database/*.sqlite-shm
+database/*.sqlite-wal
+public/assets/uploads/*
+!public/assets/uploads/.htaccess
